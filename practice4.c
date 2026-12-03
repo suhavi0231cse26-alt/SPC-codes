@@ -1,11 +1,10 @@
 #include<stdio.h>
+#define pi 3.14
+int area(int r){
+    return r*r*pi;
+}
 int main(){
-    int n;
-    scanf("%d",&n);
-    for(int i=1;i<=10;i++)
-    {
-       int a=n*i;
-       printf("%dx%d=%d\n",n,i,a);
-    }
-    
+    int radius;
+    scanf("%d",&radius);
+    printf("%d",area(radius));
 }

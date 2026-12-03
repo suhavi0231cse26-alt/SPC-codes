@@ -1,7 +1,11 @@
 #include<stdio.h>
+int add(int a, int b)
+{
+    return a+b;
+}
 int main(){
-    for(int i=0;i<=10;i++)
-    {
-       printf("%d",i);
-    }
+  int num1,num2;
+  scanf("%d%d",&num1,&num2);
+  int res = add(num1,num2);
+  printf("%d",res);
 }

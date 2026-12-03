@@ -1,6 +1,14 @@
 #include<stdio.h>
+int max(int a, int b)
+{ 
+    if(a>b)
+      return a;
+    else
+      return b;
+}
 int main(){
-    for (int i=0;i<=50;i=i+2){
-        printf("%d",i);
-    }
+    int num1,num2;
+    scanf("%d%d",&num1,&num2);
+    printf("%d",max(num1,num2));
+
 }

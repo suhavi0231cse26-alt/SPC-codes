@@ -1,9 +1,13 @@
 #include<stdio.h>
+void evenodd(int n)
+{
+    if(n%2==0)
+     printf("even") ;
+     else
+     printf("odd");
+}
 int main(){
-    int n,fac=1;
-    scanf("%d",&n);
-    for(int i=1;i<=n;i++){
-        fac=fac*i;
-    }
-    printf("%d",fac);
+    int num1;
+    scanf("%d",&num1);
+    evenodd(num1);
 }
